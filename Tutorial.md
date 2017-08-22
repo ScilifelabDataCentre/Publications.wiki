@@ -1,6 +1,6 @@
 ## Publication reference
 
-A publication should be represented by one and only one entry in the system. This is the publication reference. It contains title, authors, bibliographic data, abstract, and labels.
+The publication reference is the entry in the database that represents a publication. There should be only one such reference for each publication in the database. The publication reference contains title, authors, bibliographic data, abstract, and labels.
 
 ### Adding by fetching
 
