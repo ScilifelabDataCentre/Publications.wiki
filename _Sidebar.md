@@ -1,1 +1,2 @@
 - [Installation](Installation)
+- [How to](How-to)
