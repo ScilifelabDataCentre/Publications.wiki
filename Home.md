@@ -1,5 +1,5 @@
 Welcome to the wiki for Publications, a simple web-based publications reference database system.
 
 - [Installation](Installation)
-- [Tutorial](Tutorial)
+- [Overview](Overview)
 - [How to](How-to)
