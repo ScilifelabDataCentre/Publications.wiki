@@ -1,4 +1,4 @@
 - [Home](.)
 - [Installation](Installation)
-- [Tutorial](Tutorial)
+- [Overview](Overview)
 - [How to](How-to)
