@@ -20,6 +20,8 @@ Refrain from adding preprints or publication references which have not yet got a
 
 ## Labels
 
+Labels can be used to classify publication references. A common use case is to denote the facility(-ies) that a publication is associated with. Labels may also be used to tag references that are incomplete, or any classification scheme that may be useful.
+
 ## Blacklisting
 
 The ordinary delete operation simply removes the publication reference and all its data from the database.
@@ -31,3 +33,9 @@ The blacklist operation does the same. In addition, a note is made in the databa
 A curator account is associated with one or a few labels which represent the facility(-ies) which the curator is responsible for. A curator can add and remove the his/her own labels to any publication.
 
 A curator cannot change labels for other facilities. If the curator thinks another label has been wrongly given to a publication, that curator will have to discuss it with the responsible other curator, or with the site admin.
+
+## Curator labels
+
+A curator account can be associated with one or more labels, for example the facility(-ies) for which the curator is responsible. A curator can add and remove only his/her own labels to any publication reference.
+
+A curator cannot change other labels. If the curator considers another label to be wrongly associated with a publication, this will have to be raised with the relevant other curator, or with the site admin.
