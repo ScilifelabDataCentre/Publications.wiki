@@ -2,9 +2,13 @@
 
 A publication should be represented by one and only one entry in the system. This is the publication reference. It contains title, authors, bibliographic data, abstract, and labels.
 
-### Adding
+### Adding by fetching
 
 Publication references should preferably be added by the "fetching data" method, whereby a Digital Object Identifier (DOI) or PubMed identifier (PMID) is used to fetch the publication reference data from external services. This methods checks whether the DOI or PMID already exists in the database, avoiding multiple copies.
+
+### Adding manually
+
+Publication references can be added manually by filling in a form. This is for publication that have neither a DOI nor a PMID.
 
 ### Multiple copies
 
@@ -17,6 +21,10 @@ Refrain from adding preprints or publication references which have not yet got a
 ## Labels
 
 ## Blacklisting
+
+The ordinary delete operation simply removes the publication reference and all its data from the database.
+
+The blacklist operation does the same. In addition, a note is made in the database of the DOI and/or PMID of the publication reference. This is checked to prevent that publication from being fetched again, for example by automatic fetch procedures. The blacklisting can be overridden manually by ticking the checkbox in the fetch page.
 
 ## Curator account
 
