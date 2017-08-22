@@ -1,0 +1,3 @@
+To browse, search and read the data in the Publications system, one does **not** need to have an account. All data is public.
+
+If you wish to add and edit publication references and their data, you need a curator account. It is not possible to obtain such an account by registration within the system. You need to contact the admin of the system and ask for an account. See the "Contact" page in the drop-down menu "About".
