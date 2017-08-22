@@ -1,0 +1,17 @@
+## Publication reference
+
+A publication should be represented by one and only one entry in the system. This is the publication reference. It contains title, authors, bibliographic data, abstract, and labels.
+
+Publication references should preferably be added by the "fetching data" method, whereby a Digital Object Identifier (DOI) or PubMed identifier (PMID) is used to fetch the publication reference data from external services. This methods checks whether the DOI or PMID already exists in the database, avoiding multiple copies.
+
+Multiple copies of a publication reference may be created by mistake, for example when adding a reference manually that in fact has already been added. There is currently no simple automated way to discover and handle this. One has to select which reference to keep, add any relevant data from the other copy to it, and delete the other copy manually.
+
+## Labels
+
+## Blacklisting
+
+## Curator account
+
+A curator account is associated with one or a few labels which represent the facility(-ies) which the curator is responsible for. A curator can add and remove the his/her own labels to any publication.
+
+A curator cannot change labels for other facilities. If the curator thinks another label has been wrongly given to a publication, that curator will have to discuss it with the responsible other curator, or with the site admin.
