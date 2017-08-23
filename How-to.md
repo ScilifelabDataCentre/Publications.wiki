@@ -1,4 +1,5 @@
 - [Obtain an account](How-to-obtain-an-account)
 - [Set password for an account](Set-password-for-an-account)
+- [Check the info for your account](Check-the-info-for-your-account)
 - Add a publication reference by fetching
 - Add a publication reference by manual addition
