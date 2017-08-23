@@ -4,3 +4,4 @@
 - [Correct or merge labels](Correct-or-merge-labels)
 - [Add a publication reference by fetching](Add-a-publication-reference-by-fetching)
 - [Add a publication reference by manual addition](Add-a-publication-reference-by-manual-addition)
+- [Do not delete publications](Do-not-delete-publications)
