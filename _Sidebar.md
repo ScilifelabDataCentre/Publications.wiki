@@ -2,3 +2,4 @@
 - [Installation](Installation)
 - [Overview](Overview)
 - [How to](How-to)
+- [Terms explained](Terms-explained)
