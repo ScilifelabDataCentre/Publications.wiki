@@ -1,6 +1,18 @@
 Below are explanations of some terms used in the Publications system.
 
-### [Verified](#verified)
+### [Blacklist](#Blacklist)
+
+The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, remove the entry from the database, and simultaneously make sure that it does not get added at a later stage.
+
+Automatic import procedures must not add publication references that are present in the blacklist.
+
+A curator may override a blacklist entry by explicitly checking an input box in the fetch page. This is to allow rescinding a previous decision, and should be used with care.
+
+### [Override](#Override)
+
+If a blacklist entry has been determined to be wrong, or the policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
+
+### [Verified](#Verified)
 
 A publication reference may be in one of two different states: **verified** and **unverified**.
 
