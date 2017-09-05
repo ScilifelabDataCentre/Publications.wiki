@@ -8,6 +8,10 @@ Automatic import procedures must not add publication references that are present
 
 A curator may override a blacklist entry by explicitly checking an input box in the fetch page. This is to allow rescinding a previous decision, and should be used with care.
 
+### [Delete](#Delete)
+
+A publication reference may be deleted, in which case all its information is removed from the database, as expected. There is nothing to stop this publication reference from being added again. This is the main difference between deleting and blacklisting, where a record of the publication reference is kept in a separate list, in order to stop it from being added again.
+
 ### [Override](#Override)
 
 If a blacklist entry has been determined to be wrong, or the policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
