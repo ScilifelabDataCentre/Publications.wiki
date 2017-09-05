@@ -2,7 +2,7 @@ Below are explanations of some terms used in the Publications system.
 
 ### [Blacklist](#Blacklist)
 
-The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, remove the entry from the database, and simultaneously make sure that it does not get added at a later stage.
+The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, delete the entry from the database, and simultaneously ensure that it does not get added at a later stage.
 
 Automatic import procedures must not add publication references that are present in the blacklist.
 
@@ -10,7 +10,7 @@ A curator may override a blacklist entry by explicitly checking an input box in 
 
 ### [Delete](#Delete)
 
-A publication reference may be deleted, in which case all its information is removed from the database, as expected. There is nothing to stop this publication reference from being added again. This is the main difference between deleting and blacklisting, where a record of the publication reference is kept in a separate list, in order to stop it from being added again.
+A publication reference may be deleted, in which case all its information is removed from the database, as expected. There is nothing to stop this publication reference from being added again. This is different from blacklisting (see above) a publication reference, which deletes it **and** precludes it from being fetched again.
 
 ### [Override](#Override)
 
