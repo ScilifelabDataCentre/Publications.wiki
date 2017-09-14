@@ -1,2 +1,25 @@
 This is a description of how the database system is supposed to be maintained by the curators.
 
+## Check labels
+
+- Check which labels your account has associated with it. Are they correct? Should you any other labels?
+
+- Check [all labels](https://publications.scilifelab.se/labels) to make sure that there are no superfluous ones, and that they are complete.
+
+- If not, then contact the [site administrator](https://publications.scilifelab.se/contact). Curators cannot change labels.
+
+# Check previous publications
+
+- Go through the list of already loaded publication references that have been given your label(s). Are they correct? Edit the publication if not; you may change the association with your labels.
+
+- If a publication is incorrectly associated (or not) with a label that you do not have, then you need to contact the person(s) for that label.
+
+- Is a publication totally irrelevant to this database? Then use the blacklist button to delete it and ensure that it is not loaded again.
+
+# Add new publications
+
+- To add a new publication reference, use the (fetch page)[https://publications.scilifelab.se/fetch], which allows import of data using only the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again. Your label(s) will be associated with the publication. This is to avoid duplicates in the database.
+
+- Do not add pre-print publications lacking PMID or DOI. The only allowed exception are publications that will never receive such identifiers, such as some conference proceedings abstracts.
+
+- When adding a new reference using PMID or DOI, the publication will be set as **unverified*. Check the data before clicking on **Verify**. It will not be searchable, nor is it counted, unless it has been verified.
