@@ -4,5 +4,6 @@ There are links to the SciLifeLab Publications site in these texts. If you are r
 
 - [Installation](Installation)
 - [Overview](Overview)
+- [Recommended work routine](Recommended-work-routine)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
