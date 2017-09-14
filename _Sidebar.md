@@ -1,5 +1,6 @@
 - [Home](.)
 - [Installation](Installation)
 - [Overview](Overview)
+- [Recommended work routine](Recommended-work-routine)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
