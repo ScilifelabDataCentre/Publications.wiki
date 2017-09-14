@@ -1,6 +1,6 @@
 - [Home](.)
 - [Installation](Installation)
 - [Overview](Overview)
-- [Standard operating procedure](Standard-operating-proecudure)
+- [Standard operating procedure](Standard-operating-procedure)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
