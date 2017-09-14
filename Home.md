@@ -4,6 +4,6 @@ There are links to the SciLifeLab Publications site in these texts. If you are r
 
 - [Installation](Installation)
 - [Overview](Overview)
-- [Standard operating procedure](Standard-operating-proecudure)
+- [Standard operating procedure](Standard-operating-procedure)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
