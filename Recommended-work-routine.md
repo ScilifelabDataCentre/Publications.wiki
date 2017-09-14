@@ -8,7 +8,7 @@ This is a description of how the database system is supposed to be maintained by
 
 - If not, then contact the [site administrator](https://publications.scilifelab.se/contact). Curators cannot change labels.
 
-# Check previous publications
+## Check previous publications
 
 - Go through the list of already loaded publication references that have been given your label(s). Are they correct? Edit the publication if not; you may change the association with your labels.
 
@@ -16,7 +16,7 @@ This is a description of how the database system is supposed to be maintained by
 
 - Is a publication totally irrelevant to this database? Then use the blacklist button to delete it and ensure that it is not loaded again.
 
-# Add new publications
+## Add new publications
 
 - To add a new publication reference, use the [fetch page](https://publications.scilifelab.se/fetch), which allows import of data using only the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again. Your label(s) will be associated with the publication. This is to avoid duplicates in the database.
 
