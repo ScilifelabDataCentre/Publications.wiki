@@ -18,7 +18,7 @@ This is a description of how the database system is supposed to be maintained by
 
 # Add new publications
 
-- To add a new publication reference, use the (fetch page)[https://publications.scilifelab.se/fetch], which allows import of data using only the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again. Your label(s) will be associated with the publication. This is to avoid duplicates in the database.
+- To add a new publication reference, use the [fetch page](https://publications.scilifelab.se/fetch), which allows import of data using only the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again. Your label(s) will be associated with the publication. This is to avoid duplicates in the database.
 
 - Do not add pre-print publications lacking PMID or DOI. The only allowed exception are publications that will never receive such identifiers, such as some conference proceedings abstracts.
 
