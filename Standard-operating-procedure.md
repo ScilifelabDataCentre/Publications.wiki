@@ -2,11 +2,11 @@ This is a description of how the database system is supposed to be maintained by
 
 ## Check labels
 
-- Check which labels your account has associated with it. Are they correct? Should you any other labels?
+- Check which labels your account has associated with it. Are they correct? Should you be associated with any other labels?
 
 - Check [all labels](https://publications.scilifelab.se/labels) to make sure that there are no superfluous ones, and that they are complete.
 
-- If not, then contact the [site administrator](https://publications.scilifelab.se/contact). Curators cannot change labels.
+- If anything needs to be fixed, contact the [site administrator](https://publications.scilifelab.se/contact). Curators cannot change labels.
 
 ## Check previous publications
 
