@@ -1,4 +1,4 @@
-This is a description of how the database system is supposed to be maintained by the curators.
+This is a description of how the database system is supposed to be maintained by the curators. A curator may edit any publication reference. All edits are recorded in a log for all to see.
 
 ## Check labels
 
@@ -14,7 +14,7 @@ This is a description of how the database system is supposed to be maintained by
 
 - If a publication is incorrectly associated (or not) with a label that you do not have, then you need to contact the person(s) for that label.
 
-- Is a publication totally irrelevant to this database? Then use the blacklist button to delete it and ensure that it is not loaded again.
+- Is a publication totally irrelevant to this database? Then use the blacklist button. This will delete it and flag it using the PMID/DOI so that it is not loaded again.
 
 ## Add new publications
 
