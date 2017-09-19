@@ -4,7 +4,7 @@ Note that edits are recorded in a log for all to see.
 
 ## Check labels
 
-- Check which labels your account has associated with it. Are they correct? Should you be associated with any other labels?
+- Check which labels your account is associated with. Are these correct? Should you be associated with any other labels?
 
 - Check [all labels](https://publications.scilifelab.se/labels) to make sure that there are no superfluous ones, and that they are complete.
 
