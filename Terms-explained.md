@@ -1,10 +1,10 @@
 Below are explanations of some terms used in the Publications system.
 
-### [Admin](#Admin)
+### Admin
 
 An admin is an account in the system with all available privileges, including creating, enabling and disabling curator accounts. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
 
-### [Blacklist](#Blacklist)
+### Blacklist
 
 The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, delete the entry from the database, and simultaneously ensure that it does not get added at a later stage.
 
@@ -12,23 +12,21 @@ Automatic import procedures must not add publication references that are present
 
 A curator may override a blacklist entry by explicitly checking an input box in the fetch page. This is to allow rescinding a previous decision, and should be used with care.
 
-### [Curator](#Curator)
+### Curator
 
 A curator is an account in the system with the privileges to add, edit, delete and blacklist publication references, and to add the labels which it has been assigned by the admin. A curator account requires login. It is created by the admin, it is not possible to register one's own account.
 
 Curator accounts are usually owned by facility or lab managers who have the responsibility of keeping track of the publications for their facility or lab.
 
-### [Delete](#Delete)
+### Delete
 
 A publication reference may be deleted, in which case all its information is removed from the database, as expected. There is nothing to stop this publication reference from being added again. This is different from blacklisting (see above) a publication reference, which deletes it **and** precludes it from being fetched again.
 
-### [Override](#Override)
+### Override
 
 If a blacklist entry has been determined to be wrong, or the policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
 
 ### Verified
-
-### [Verified](#Verified)
 
 A publication reference may be in one of two different states: **verified** and **unverified**.
 
