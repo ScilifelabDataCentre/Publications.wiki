@@ -20,8 +20,8 @@ Note that edits are recorded in a log for all to see.
 
 ## Add new publications
 
-- To add a new publication reference, use the [fetch page](https://publications.scilifelab.se/fetch), which allows import of data using only the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again. Your label(s) will be associated with the publication. This is to avoid duplicates in the database.
+- To add a new publication reference, use the [fetch page](https://publications.scilifelab.se/fetch), which allows import of data using just the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again in order to avoid duplicates in the database. Your label(s) will be associated with the publication, if they weren't already.
 
 - Do not use the [add page](https://publications.scilifelab.se/add) for a pre-print publication which currently has no PMID/DOI but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
 
-- When adding a new reference using PMID or DOI, the publication will be set as **unverified**. Check the data before clicking on **Verify**. It will not be searchable, nor is it counted, unless it has been verified.
+- When adding a new reference using PMID or DOI, the publication will be set as **unverified**. Check the data before clicking on **Verify**. This to spot garbage if the PMID or DOI was wrong. The publication reference will not be searchable, nor is it counted, unless it has been verified.
