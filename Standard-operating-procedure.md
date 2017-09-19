@@ -1,4 +1,4 @@
-This is a description of how the database system is supposed to be maintained by the curators. A curator is an account that may edit any publication reference, explained [here in more detail](../wiki/Terms-explained#Curator).
+This is a description of how the database system is supposed to be maintained by the curators. A curator is an account that may edit any publication reference, explained [here in more detail](../wiki/Terms-explained#curator).
 
 Note that edits are recorded in a log for all to see.
 
