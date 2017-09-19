@@ -1,5 +1,9 @@
 Below are explanations of some terms used in the Publications system.
 
+### [Admin](#Admin)
+
+An admin is an account in the system with all available privileges, including creating, enabling and disabling accounts, and setting their roles. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
+
 ### [Blacklist](#Blacklist)
 
 The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, delete the entry from the database, and simultaneously ensure that it does not get added at a later stage.
@@ -7,6 +11,10 @@ The blacklist is a list of PubMed identifiers and DOI's of publication reference
 Automatic import procedures must not add publication references that are present in the blacklist.
 
 A curator may override a blacklist entry by explicitly checking an input box in the fetch page. This is to allow rescinding a previous decision, and should be used with care.
+
+### [Curator](#Curator)
+
+A curator is an account in the system with the privileges to add, edit, delete and blacklist publication references, and to add the labels which it has been assigned by the admin. A curator account requires login. It is created by the admin, it is not possible to register one's own account.
 
 ### [Delete](#Delete)
 
