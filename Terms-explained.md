@@ -26,6 +26,8 @@ A publication reference may be deleted, in which case all its information is rem
 
 If a blacklist entry has been determined to be wrong, or the policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
 
+### <a name="Verified">Verified</a>
+
 ### [Verified](#Verified)
 
 A publication reference may be in one of two different states: **verified** and **unverified**.
