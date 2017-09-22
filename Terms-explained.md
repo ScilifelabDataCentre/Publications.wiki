@@ -16,7 +16,7 @@ A curator may override a blacklist entry by explicitly checking an input box in 
 
 A curator is an account in the system with the privileges to add, edit, delete and blacklist publication references, and to add the labels which it has been assigned by the admin. A curator account requires login. It is created by the admin, it is not possible to register one's own account.
 
-Curator accounts are usually owned by facility or lab managers who have the responsibility of keeping track of the publications for their facility or lab.
+Curator accounts are usually held by the head of facility (HF) or a HF delegate who have the responsibility of keeping track of the publications for their facility.
 
 ### Delete
 
