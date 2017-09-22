@@ -20,7 +20,7 @@ Refrain from adding preprints or publication references which have not yet got a
 
 ## Labels
 
-Labels can be used to classify publication references. A common use case is to denote the facility(-ies) that a publication is associated with. Labels may also be used to tag references that are incomplete, or any classification scheme that may be useful.
+Labels are used to classify publication references. A common use case is to denote the facility(-ies) that a publication is associated with. Labels may also be used to tag references that are incomplete, or any other classification purpose that may be useful.
 
 ## Blacklisting
 
