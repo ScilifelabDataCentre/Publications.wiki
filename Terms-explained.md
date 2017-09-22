@@ -2,7 +2,7 @@ Below are explanations of some terms used in the Publications system.
 
 ### Admin
 
-An admin is an account in the system with all available privileges, including creating, enabling and disabling curator accounts. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
+An admin (also called site administrator) is an account in the system with all available privileges, including creating, enabling and disabling curator accounts. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
 
 ### Blacklist
 
