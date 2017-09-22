@@ -6,7 +6,7 @@ Note that all edits are recorded in a log.
 
 - Check which [labels](../wiki/Terms-explained#label) your account is associated with. These are shown on the page for you account; click your account name in the top menu after logging in. Are your labels correct? Only the admin can change which labels a curator may assign.
 
-- The existence of a label in the system is controlled by the admin [site administrator](https://publications.scilifelab.se/contact). Only the admin can add, edit or delete a label as such.
+- The existence of a label in the system is controlled by the [admin](https://publications.scilifelab.se/contact). Only the admin can add, edit or delete a label as such.
 
 ## Check previous publications
 
