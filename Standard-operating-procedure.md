@@ -1,6 +1,10 @@
-This is a description of how the database system is to be maintained by the curators. A curator may add, edit pr delete any publication reference, explained [here in more detail](../wiki/Terms-explained#curator).
+This is a description of how the database system is to be maintained by the curators. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference.
 
-Note that all edits are recorded in a log.
+Please note:
+
+- All publication references are visible to the world.
+- The curator accounts (email addresses) are visible only to other curators, not the world.
+- All edits of a publication reference are logged with information on who did what when.
 
 ## Check labels
 
@@ -8,7 +12,7 @@ Note that all edits are recorded in a log.
 
 - Check which [labels](../wiki/Terms-explained#label) your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
 
-- The existence of a label in the system is controlled by the [admin](https://publications.scilifelab.se/contact). Only the admin can add, edit or delete a label as such.
+- The existence of a label in the system is controlled by the [admin](). Only the [admin](../wiki/Terms-explained#admin) can add, edit or delete a label as such.
 
 ## Check previous publications
 
@@ -16,7 +20,7 @@ Note that all edits are recorded in a log.
 
 - If an existing publication lacks your label, then just edit the publication to add your label.
 
-- If a publication is incorrectly associated with a label that you have not been assigned to, then you need to contact the person(s) for that label.
+- If a publication is incorrectly associated with a label that you have not been assigned to, then you need to contact the person(s) assigned to that label.
 
 - Is a publication totally irrelevant to this database? Then use the blacklist button. This will delete it and flag it using the PMID/DOI so that it is not loaded again.
 
