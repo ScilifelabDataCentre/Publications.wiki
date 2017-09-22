@@ -22,6 +22,10 @@ Curator accounts are usually owned by facility or lab managers who have the resp
 
 A publication reference may be deleted, in which case all its information is removed from the database, as expected. There is nothing to stop this publication reference from being added again. This is different from blacklisting (see above) a publication reference, which deletes it **and** precludes it from being fetched again.
 
+### Label
+
+A label is a classification of a publication reference. It is used to denote which facilities were involved in a publication, but can also be used for other classification purposes. Only the admin can define new labels, and set which curators can assign which labels.
+
 ### Override
 
 If a publication has been wrongly blacklisted, or the database policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
