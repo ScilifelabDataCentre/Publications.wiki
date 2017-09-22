@@ -4,7 +4,7 @@ Note that all edits are recorded in a log.
 
 ## Check labels
 
-- In the SciLifeLab instance, labels are used to denote facilities involved in the publication. This may be different in other instances of the system.
+- In the [SciLifeLab publications system](https://publications.scilifelab.se/), labels are used to denote facilities involved in the publication. This may be different in other instances of the system.
 
 - Check which [labels](../wiki/Terms-explained#label) your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
 
