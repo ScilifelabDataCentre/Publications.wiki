@@ -4,6 +4,8 @@ Below are explanations of some terms used in the Publications system.
 
 An admin (also called site administrator) is an account in the system with all available privileges, including creating, enabling and disabling curator accounts. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
 
+Contact information for you admin is located in the [Contacts page](https://publications.scilifelab.se/contact).
+
 ### Blacklist
 
 The blacklist is a list of PubMed identifiers and DOI's of publication references that should not be present in the database. The idea is that a curator should be able to decide that a specific publication reference is clearly irrelevant for the database, delete the entry from the database, and simultaneously ensure that it does not get added at a later stage.
