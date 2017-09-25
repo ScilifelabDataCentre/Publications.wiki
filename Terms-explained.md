@@ -34,7 +34,7 @@ If a publication has been wrongly blacklisted, or the database policy has change
 
 ### Qualifier
 
-A label may be , if the the site has been so configured. This is used to denote the type of association between the publication and the label. In the SciLifeLab instance, the qualifiers are:
+A label may be , if the the site has been so configured. This is used to denote the type of association between the publication and the label. In the [SciLifeLab Publications system](https://publications.scilifelab.se/), the qualifiers are:
 
 - Service: Publication where facility member is not part of authors list.
 - Collaborative: Publication where a facility member is a part of authors list.
