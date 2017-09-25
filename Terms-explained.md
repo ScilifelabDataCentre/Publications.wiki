@@ -26,11 +26,19 @@ A publication reference may be deleted, in which case all its information is rem
 
 ### Label
 
-A label is a classification of a publication reference. It is used to denote which facilities were involved in a publication, but can also be used for other classification purposes. Only the admin can define new labels, and set which curators can assign which labels.
+A label is a classification of a publication reference. It is used to denote which facilities were involved in a publication, but can also be used for other classification purposes. Only the admin can define new labels, and set which curators can assign which labels. See also [qualifier](#qualifier).
 
 ### Override
 
 If a publication has been wrongly blacklisted, or the database policy has changed, then a previously blacklisted publication reference may be fetched if the curator checks the override input box in the fetch page.
+
+### Qualifier
+
+A label may be , if the the site has been so configured. This is used to denote the type of association between the publication and the label. In the SciLifeLab instance, the qualifiers are:
+
+- Service: Publication where facility member is not part of authors list.
+- Collaborative: Publication where a facility member is a part of authors list.
+- Technology development: Publication with facility internal technology development. Facility member is part of authors list.
 
 ### Verified
 
