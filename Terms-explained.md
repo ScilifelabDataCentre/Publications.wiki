@@ -36,9 +36,9 @@ If a publication has been wrongly blacklisted, or the database policy has change
 
 A label may be qualified, if the the site has been so configured. This is used to denote the type of association between the publication and the label. In the [SciLifeLab Publications system](https://publications.scilifelab.se/), the qualifiers are:
 
-- Service: Publication where facility member is not part of authors list.
-- Collaborative: Publication where a facility member is a part of authors list.
-- Technology development: Publication with facility internal technology development. Facility member is part of authors list.
+- Service: Publication where facility members are not in the authors list.
+- Collaborative: Publication where a facility member is in the authors list.
+- Technology development: Publication with facility internal technology development. A facility member is in the authors list.
 
 ### Verified
 
