@@ -32,4 +32,4 @@ Please note:
 
 - Do not use the [add page](https://publications.scilifelab.se/add) for a pre-print publication which currently has no PMID/DOI but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
 
-- When adding a new reference using PMID or DOI, the publication will be set as **unverified**. Make sure that the publication reference is correct before clicking on **Verify**. This to avoid garbage if the PMID or DOI was wrong, in which case the publication should just be deleted. The publication reference will not be searchable, nor is it counted, unless it has been verified.
+- When adding a new reference using PMID or DOI, the publication will be set as **unverified**. Make sure that the publication reference is correct before clicking on **Verify**. This is to avoid garbage if the PMID or DOI was wrong, in which case the publication should just be deleted. The publication reference will not be searchable, nor is it counted, unless it has been verified.
