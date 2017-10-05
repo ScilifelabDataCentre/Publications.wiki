@@ -3,6 +3,7 @@ This is a description of how the database system is to be maintained by the cura
 Please note:
 
 - All publication references are visible to the world.
+- Only publications that have actually used your facility's resources should be included. If a scientist in the facility has published work that did **not** use the facility, then it should not be included.
 - One publication should have only one reference (record) in the database. Do not create duplicates.
 - The curator accounts (email addresses) are visible only to other curators, not the world.
 - All edits of a publication reference are logged with information on who did what when.
