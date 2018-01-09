@@ -1,4 +1,4 @@
-This is a description of how the database system is to be maintained by the curators. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference.
+This is a description of how the database system is to be maintained by the curators. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system](https://publications.scilifelab.se/), but should also generally apply to other installations.
 
 Please note:
 
@@ -10,7 +10,7 @@ Please note:
 
 ## Check labels
 
-- In the [SciLifeLab publications system](https://publications.scilifelab.se/), labels are used to denote facilities involved in the publication. This may be different in other instances of the system.
+- Labels are used to denote the SciLifeLab facilities that were involved in the work for the publication. (This may be different in other instances of the system.)
 
 - Check which [labels](../wiki/Terms-explained#label) your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
 
@@ -32,6 +32,6 @@ Please note:
 
 - When you fetch or add a publication, you should check which of your label(s) that are to be associated with the publication, and which qualifier to use. This can also be edited later.
 
-- Do not use the [add page](https://publications.scilifelab.se/add) for a pre-print publication which currently has no PMID/DOI but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
+- Do not use the [add page](https://publications.scilifelab.se/add) for a pre-print publication which currently has no PMID/DOI, but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
 
 - When adding a new reference using PMID or DOI, the publication will be set as **unverified**. Make sure that the publication reference is correct before clicking on **Verify**. This is to avoid garbage if the PMID or DOI was wrong, in which case the publication should just be deleted. The publication reference will not be searchable, nor is it counted, unless it has been verified.
