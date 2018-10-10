@@ -1,5 +1,11 @@
 Below are explanations of some terms used in the Publications system.
 
+## Acquire
+
+A curator may acquire a publication for editing. The publication is then blocked for a limited period of time (1 day by default) for editing by any other curator. This is useful to show others that a curator intends to work on some aspect of the publication.
+
+Only the admin and the curator can release the publication during that period. The publication remains acquired after the period, but any curator may release it when the period has expired.
+
 ### Admin
 
 An admin (also called site administrator) is an account in the system with all available privileges, including creating, enabling and disabling curator accounts. Only the admin can edit labels and assign them to curators. The admin can add, edit, delete and blacklist publication references.
@@ -39,6 +45,10 @@ A label may be qualified, if the the site has been so configured. This is used t
 - Service: Publication where facility members are not in the authors list.
 - Collaborative: Publication where a facility member is in the authors list.
 - Technology development: Publication with facility internal technology development. A facility member is in the authors list.
+
+## Release
+
+A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquire period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
 
 ### Verified
 
