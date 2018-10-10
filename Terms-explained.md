@@ -1,6 +1,6 @@
 Below are explanations of some terms used in the Publications system.
 
-## Acquire
+### Acquire
 
 A curator may acquire a publication for editing. The publication is then blocked for a limited period of time (1 day by default) for editing by any other curator. This is useful to show others that a curator intends to work on some aspect of the publication.
 
@@ -46,7 +46,7 @@ A label may be qualified, if the the site has been so configured. This is used t
 - Collaborative: Publication where a facility member is in the authors list.
 - Technology development: Publication with facility internal technology development. A facility member is in the authors list.
 
-## Release
+### Release
 
 A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquire period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
 
