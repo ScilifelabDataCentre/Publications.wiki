@@ -7,6 +7,7 @@ Please note:
 - One publication should have only one reference (record) in the database. Do not create duplicates.
 - The curator accounts (email addresses) are visible only to other curators, not the world.
 - All edits of a publication reference are logged with information on who did what when.
+- The feature `verified` has been removed. All added publications are visible immediately.
 
 ## Check labels
 
