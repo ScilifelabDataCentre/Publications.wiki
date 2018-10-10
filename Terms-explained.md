@@ -2,9 +2,11 @@ Here are explanations of some terms used in the Publications system.
 
 ### Acquire
 
-A curator may acquire a publication for editing. The publication is then blocked for a limited period of time (1 day by default) for editing by any other curator. This is useful to show others that a curator intends to work on some aspect of the publication.
+A curator may acquire a publication. The publication is then blocked for a limited period of time (1 day by default) from editing by any other curator.
 
-Only the admin and the curator can release the publication during that period. The publication remains acquired after the period, but any curator may release it when the period has expired.
+Note that it is not necessary to acquire a publication in order to edit it. This is just a mechanism to make clear to other curators that one is going to work on the publication entry and does not want interference from any other curator.
+
+Only the admin and the curator can release the publication during the period. The publication remains acquired after the acquisition period has expired, but any curator will be able to release it.
 
 ### Admin
 
@@ -48,7 +50,7 @@ A label may be qualified, if the the site has been so configured. This is used t
 
 ### Release
 
-A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquire period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
+A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquisition period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
 
 ### Verified
 
