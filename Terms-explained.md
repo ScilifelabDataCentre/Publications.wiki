@@ -1,4 +1,4 @@
-Below are explanations of some terms used in the Publications system.
+Here are explanations of some terms used in the Publications system.
 
 ### Acquire
 
