@@ -51,13 +51,3 @@ A label may be qualified, if the the site has been so configured. This is used t
 ### Release
 
 A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquisition period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
-
-### Verified
-
-A publication reference may be in one of two different states: **verified** and **unverified**.
-
-When a publication reference is fetched, it is automatically set as **unverified**. The idea is that a curator must check the publication reference and set it explicitly as **verified** in order to avoid silly mistakes, such as importing using the wrong PubMed identifier. An unverified publication reference is not visible in the system except in the curator's "Unverified" page. This means that it is not visible in lists and in search results.
-
-Once the publication reference is **verified** it becomes visible to all.
-
-A curator should therefore verify a publication reference immediately after fetch. Another approach is to go to the "Unverified" page, where all publications with a label that matches the curator's labels will appear, and verify the publications there.
