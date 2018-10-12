@@ -6,6 +6,8 @@ The publication reference is the entry in the database that represents a publica
 
 Publication references should preferably be added by the "fetching data" method, whereby a Digital Object Identifier (DOI) or PubMed identifier (PMID) is used to fetch the publication reference data from external services. This methods checks whether the DOI or PMID already exists in the database, avoiding multiple copies.
 
+There is an [API call](Use-API-fetch) for using this feature in a script.
+
 ### Adding manually
 
 Publication references can be added manually by filling in a form. This is for publication that have neither a DOI nor a PMID.
