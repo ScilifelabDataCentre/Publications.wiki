@@ -1,8 +1,8 @@
-There is an API for asking the server to fetch publications specified by PubMed identifier (PMID) or Digital Object Identifier (DOI; uses Crossref). An example script can be found in the `publications/scripts` directory.
+There is an API for asking the server to fetch publications specified by PubMed identifier (PMID) or Digital Object Identifier (DOI; uses Crossref).
 
-**Note** that this API call fetches only one publication at a time.
+**Note** that the API call fetches only one publication at a time.
 
-Here is an example of client code using the third-party package `requests` for HTTP interaction. `base_url` is the base URL for the Publications server, and `apikey` is the API key defined for your account.
+Here is an example of client code using the third-party package `requests` for HTTP interaction. `base_url` is the base URL for the Publications server, and `apikey` is the API key defined for your account. The code can be found [here](https://github.com/pekrau/Publications/tree/master/publications/api).
 
 ```
 url = "{base_url}/api/publication".format(base_url=base_url.rstrip('/'))
@@ -17,4 +17,3 @@ else:
     return response.json()['href']
 ```
 
-The code can be found [here](https://github.com/pekrau/Publications/tree/master/publications/api).
