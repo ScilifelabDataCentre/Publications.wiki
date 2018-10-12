@@ -5,3 +5,4 @@
 - [Add a publication reference by fetching](Add-a-publication-reference-by-fetching)
 - [Add a publication reference by manual addition](Add-a-publication-reference-by-manual-addition)
 - [Do not delete publications](Do-not-delete-publications)
+- [Use-API-fetch](Use-API-fetch)
