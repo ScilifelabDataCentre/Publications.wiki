@@ -16,3 +16,5 @@ if response.status_code != 200:
 else:
     return response.json()['href']
 ```
+
+The code can be found [here](https://github.com/pekrau/Publications/tree/master/publications/api).
