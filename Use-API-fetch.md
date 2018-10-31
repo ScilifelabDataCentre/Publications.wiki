@@ -1,4 +1,4 @@
-There is an API for asking the server to fetch publication data from PubMed och Crossref specified by PubMed identifier (PMID) or Digital Object Identifier (DOI).
+There is an API for asking the server to fetch publication data from PubMed or Crossref given a PubMed identifier (PMID) or Digital Object Identifier (DOI).
 
 **Note** that the API call fetches only one publication at a time.
 
