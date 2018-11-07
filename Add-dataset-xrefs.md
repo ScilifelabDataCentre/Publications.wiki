@@ -1,4 +1,4 @@
-A reference to an external dataset associated with a publication is added as an [xref]((../wiki/Terms-explained#xref). The standard procedure for doing this is as follows:
+A reference to an external dataset associated with a publication is added as an [xref](../wiki/Terms-explained#xref). The standard procedure for doing this is as follows:
 
 1. Log in as a curator. If you do not have a curator account, email your site admin (see the menu item **About** -> **Contact**).
 
