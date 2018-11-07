@@ -5,5 +5,6 @@ There are links to the SciLifeLab Publications site in these texts. If you are r
 - [Installation](Installation)
 - [Overview](Overview)
 - [Standard operating procedure](Standard-operating-procedure)
+- [Add dataset xrefs](Add-dataset-xrefs)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
