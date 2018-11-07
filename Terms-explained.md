@@ -51,3 +51,9 @@ A label may be qualified, if the the site has been so configured. This is used t
 ### Release
 
 A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquisition period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
+
+### Xref
+
+An xref is a reference to an external resource, most often a database entry. Ideally, it should be accessible on the web. The reference consists of two parts: The database (`db` in the source code) and the accession (`key`). In those cases where the database provides a URL template, the system can be configured to allow the button in the interface to open a new browser tab for the database entry.
+
+There is currently also an optional free-text description field associated with an xref. This may be used for a brief characterization of the data available in the database entry.
