@@ -4,9 +4,9 @@ Here are explanations of some terms used in the Publications system.
 
 A curator may acquire a publication. The publication is then blocked for a limited period of time (1 day by default) from editing by any other curator.
 
-Note that it is not necessary to acquire a publication in order to edit it. This is just a mechanism to make clear to other curators that one is going to work on the publication entry and does not want interference from any other curator.
+Note that it is not necessary to acquire a publication in order to edit it. This is just a mechanism to make announce to other curators that one is going to work on the publication entry and prohibits interference from any other curator.
 
-Only the admin and the curator can release the publication during the period. The publication remains acquired after the acquisition period has expired, but any curator will be able to release it.
+Only the admin and the curator can release the publication during the period. The publication remains acquired after the acquisition period has expired, but any curator will then be able to release it.
 
 ### Admin
 
