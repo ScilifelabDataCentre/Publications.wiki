@@ -6,7 +6,7 @@ A reference to an external dataset associated with a publication is called an [x
 
 3. Click the **Acquire** button. This will lock the publication for you to edit during 24 hours. No-one else will be able to edit it, but all can still view it as usual. After 24 hours, the lock will remain, but any other curator will be able to release it.
 
-4. To add a new the xref, click the **Edit xrefs** button. The page shown allows adding a new xref, as well as deleting existing xrefs. There are some predefined databases, but it is possible to add an xref to any database. The description field should contain a brief note on the type of data in the database entry.
+4. To add a new the xref, click the **Edit xrefs** button. The page shown allows adding a new xref, as well as deleting existing xrefs. There are some predefined databases, but it is possible to add an xref to any database. The description field can be used for a brief note about the type of data in the database entry, or some other relevant information.
 
 5. If you add a new xref which has the identical database and accession as an existing xref, the old entry will be updated by the new description, if any. It is not possible to add duplicates.
 
