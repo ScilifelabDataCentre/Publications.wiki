@@ -48,6 +48,10 @@ A label may be qualified, if the the site has been so configured. This is used t
 - Collaborative: Publication where a facility member is in the authors list.
 - Technology development: Publication with facility internal technology development. A facility member is in the authors list.
 
+### QC
+
+Quality control flags can be set for a publication by any curator. The flag can be either `True`, meaning OK, or `False`, meaning something is wrong and needs to be fixed. The date and the curator is recorded when the flag is set.
+
 ### Release
 
 A publication that has been acquired by a curator must eventually be released, which means that it can be acquired and/or edited by any other curator. During the acquisition period (by default 1 day) only the admin and the acquiring curator can release it. After that period, any curator may release it.
