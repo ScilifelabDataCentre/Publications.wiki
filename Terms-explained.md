@@ -50,7 +50,7 @@ A label may be qualified, if the the site has been so configured. This is used t
 
 ### QC
 
-Quality control flags can be set for a publication by any curator. The flag can be either `True`, meaning OK, or `False`, meaning something is wrong and needs to be fixed. The date and the curator is recorded when the flag is set.
+Quality control flags can be set for different aspects of a publication by any curator. The flag can be either `True`, meaning the aspect is OK, or `False`, meaning something is wrong with the publication data which needs to be fixed. The date and the curator is recorded when the flag is set.
 
 ### Release
 
