@@ -13,15 +13,17 @@ Please note:
 
 - Labels are used to denote the SciLifeLab facilities that were involved in the work for the publication. (This may be different in other instances of the system.)
 
+- Each label also has a qualifier, which denotes what role the facility had in the publication.
+
 - Check which [labels](../wiki/Terms-explained#label) your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
 
 - The existence of a label in the system is controlled by the [admin](). Only the [admin](../wiki/Terms-explained#admin) can add, edit or delete a label as such.
 
 ## Check previous publications
 
-- Go through the list of already loaded publication references for your labels. Are they correct? Edit the publication if not.
+- Go through the list of already loaded publication references for your labels. Are they correct? Are the qualifiers of the labels correct? Edit the publication if not.
 
-- If an existing publication lacks your label, then just edit the publication to add your label.
+- If an existing publication lacks your label, then just edit the publication to add your label with the appropriate qualifier.
 
 - If a publication is incorrectly associated with a label that you have not been assigned to, then you need to contact the person(s) assigned to that label.
 
