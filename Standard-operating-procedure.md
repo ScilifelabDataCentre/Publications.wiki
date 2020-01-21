@@ -11,11 +11,11 @@ Please note:
 
 ## Check labels
 
-- Labels are used to denote the SciLifeLab facilities that were involved in the work for the publication. (This may be different in other instances of the system.)
+- [Labels](../wiki/Terms-explained#label) are used to denote the SciLifeLab facilities that were involved in the work for the publication. (This may be different in other instances of the system.)
 
-- Each label also has a qualifier, which denotes what role the facility had in the publication.
+- Each label also has a [qualifier](../wiki/Terms-explained#qualifier), which denotes what role the facility had in the publication.
 
-- Check which [labels](../wiki/Terms-explained#label) your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
+- Check which labels your account is associated with. Your labels are shown on the page for you account; click your account name in the top menu after logging in. Only the admin can change which labels a curator may assign.
 
 - The existence of a label in the system is controlled by the [admin](). Only the [admin](../wiki/Terms-explained#admin) can add, edit or delete a label as such.
 
