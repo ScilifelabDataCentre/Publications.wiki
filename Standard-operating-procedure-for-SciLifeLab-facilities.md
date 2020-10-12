@@ -1,4 +1,4 @@
-This is a description of how curators should maintain the contents of the facility publications database system. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system for facilities](https://publications.scilifelab.se/), but are very similar for other instances.
+This is a description of how curators should maintain the contents of the facility publications database system. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system for facilities (infrastructure units)](https://publications.scilifelab.se/), but are very similar for other instances.
 
 Please note:
 
