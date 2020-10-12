@@ -2,6 +2,7 @@
 - [Installation](Installation)
 - [Overview](Overview)
 - [Standard operating procedure for facilities](Standard-operating-procedure-for-facilities)
+- [Standard operating procedure for fellows](Standard-operating-procedure-for-fellows)
 - [Add dataset xrefs](Add-dataset-xrefs)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
