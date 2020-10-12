@@ -1,5 +1,5 @@
 - Install the required software:
-  - Python 2.7
+  - Python 3.6
   - tornado
   - CouchDB
   - pyyaml
