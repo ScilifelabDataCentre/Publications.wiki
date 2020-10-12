@@ -32,4 +32,4 @@ Please note:
 
 - When you fetch or add a publication, you should check that your label that is to be associated with the publication. This can also be edited later.
 
-- Do not use the "[Add page](https://publications.scilifelab.se/add)" for a pre-print publication which currently has no PMID/DOI, but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
+- Do not use the "[Add page](https://publications-affiliated.scilifelab.se/add)" for a pre-print publication which currently has no PMID/DOI, but will get one once it has been published. You will have to wait until it has obtained a PMID/DOI. The only publications that may be added without PMID/DOI are those that will never get one, such as some conference proceedings abstracts.
