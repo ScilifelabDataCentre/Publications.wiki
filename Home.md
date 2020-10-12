@@ -4,7 +4,8 @@ There are links to the SciLifeLab Publications site in these texts. If you are r
 
 - [Installation](Installation)
 - [Overview](Overview)
-- [Standard operating procedure](Standard-operating-procedure)
+- [Standard operating procedure for SciLifeLab facilities](Standard-operating-procedure-for-SciLifelab-facilities)
+- [Standard operating procedure for SciLifeLab fellows](Standard-operating-procedure-for-SciLifelab-fellows)
 - [Add dataset xrefs](Add-dataset-xrefs)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
