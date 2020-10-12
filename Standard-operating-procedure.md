@@ -1,4 +1,4 @@
-This is a description of how the database system is to be maintained by the curators. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system](https://publications.scilifelab.se/), but should also generally apply to other instances.
+This is a description of how the database system is to be maintained by the curators. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system (for facilities)](https://publications.scilifelab.se/), but should also generally apply to other instances.
 
 Please note:
 
