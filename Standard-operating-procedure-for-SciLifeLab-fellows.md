@@ -1,4 +1,4 @@
-This is a description of how SciLifeLab fellows should maintain the contents of the database system. All SciLifeLab fellows are curators in this system. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system for affiliated researchers](https://publications-affiliated.scilifelab.se/), but are very similar for other instances.
+This is a description of how SciLifeLab fellows should maintain the contents of the Publications database system. All SciLifeLab fellows are curators in this system. A [curator](../wiki/Terms-explained#curator) may add, edit or delete any publication reference. These instructions are valid for the  [SciLifeLab publications system for affiliated researchers](https://publications-affiliated.scilifelab.se/), but are very similar for other instances.
 
 Please note:
 
