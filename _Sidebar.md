@@ -1,7 +1,7 @@
 - [Home](.)
 - [Installation](Installation)
 - [Overview](Overview)
-- [Standard operating procedure](Standard-operating-procedure-for-facilities)
+- [Standard operating procedure for facilities](Standard-operating-procedure-for-facilities)
 - [Add dataset xrefs](Add-dataset-xrefs)
 - [How to](How-to)
 - [Terms explained](Terms-explained)
