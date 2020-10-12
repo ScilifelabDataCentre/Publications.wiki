@@ -6,7 +6,7 @@
   - requests
 
 - Edit your settings file, specifying the CouchDB connection, site name, etc.
-  A template file [`settings.yaml`](/pekrau/Publications/blob/master/publications/settings.yaml) is available.
+  A template file [`settings_template.yaml`](/pekrau/Publications/blob/master/publications/settings_template.yaml) is available.
 
 - Create the database `publications` in the CouchDB system using its
   interface.
