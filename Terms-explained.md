@@ -63,3 +63,7 @@ An xref is a reference to an external resource, most often a database entry. Ide
 There is currently also an optional free-text description field associated with an xref. This may be used for a brief characterization of the data available in the database entry.
 
 The procedure to add xrefs to a publication is described in [Add dataset xrefs](../wiki/Add-dataset-xrefs).
+
+### Xref-curator
+
+An xref curator is an account in the system with the privilege to edit the xrefs of publications. The use case is when a user wants to add many xrefs to several publications, but should not be allowed to edit the publications as such.
