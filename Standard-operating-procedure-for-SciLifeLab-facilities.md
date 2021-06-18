@@ -10,7 +10,7 @@ Please note:
 
 ## Check labels
 
-- [Labels](../wiki/Terms-explained#label) are used to denote the SciLifeLab facilities that were involved in the work for the publication. (This may be different in other instances of the system.)
+- [Labels](../wiki/Terms-explained#label) are used to denote the SciLifeLab facilities that were involved in the work for the publication.
 
 - Each label may also have a [qualifier](../wiki/Terms-explained#qualifier), which denotes what role the facility had in the publication.
 
@@ -30,7 +30,7 @@ Please note:
 
 ## Add new publications
 
-- To add a new publication reference, use the page "[Fetch data for publication](https://publications.scilifelab.se/fetch)" (also reached via the top menu item "Publications" -> "By fetching data"), which allows import of data using just the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists, it will not be loaded again in order to avoid duplicates in the database.
+- To add a new publication reference, use the page "[Fetch data for publication](https://publications.scilifelab.se/fetch)" (also reached via the top menu item "Publications" -> "By fetching data"), which allows import of data using just the PubMed identifier (PMID) or the Digital Object Identifier (DOI). If a publication with that PMID or DOI already exists in the database, it will not be loaded again in order to avoid duplicates in the database.
 
 - When you fetch or add a publication, you should check which of your label(s) that are to be associated with the publication, and which qualifier to use. This can also be edited later.
 
