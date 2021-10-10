@@ -40,10 +40,6 @@ A label may be qualified, if the the site has been so configured. This is used t
 - Collaborative: Publication where a facility member is in the authors list.
 - Technology development: Publication with facility internal technology development. A facility member is in the authors list.
 
-### QC
-
-Quality control flags can be set for different aspects of a publication by any curator. The flag can be either `True`, meaning the aspect is OK, or `False`, meaning something is wrong with the publication data which needs to be fixed. The date and the curator is recorded when the flag is set.
-
 ### Xref
 
 An xref is a reference to an external resource, most often a database entry. Ideally, it should be accessible on the web. The reference consists of two parts: The database (`db` in the source code) and the accession (`key`). In those cases where the database provides a URL template, the system can be configured to allow the button in the interface to open a new browser tab for the database entry.
