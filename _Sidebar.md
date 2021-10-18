@@ -1,8 +1,0 @@
-- [Home](.)
-- [Installation](Installation)
-- [Overview](Overview)
-- [Standard operating procedure for SciLifeLab facilities](Standard-operating-procedure-for-SciLifeLab-facilities)
-- [Standard operating procedure for SciLifeLab fellows](Standard-operating-procedure-for-SciLifeLab-fellows)
-- [Add dataset xrefs](Add-dataset-xrefs)
-- [How to](How-to)
-- [Terms explained](Terms-explained)
