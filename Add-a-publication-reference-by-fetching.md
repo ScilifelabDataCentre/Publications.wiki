@@ -1,6 +1,0 @@
-- Under the top menu Publications, click "By fetching data".
-- This page allows entering either a DOI (Digital Object Identifier) or a PMID (PubMed Identifier). Click "Import".
-- If that publication reference does not exist in the database, the system will go to external web resources to fetch the data.
-- If a publication reference with that DOI or PMID already exists, then the system will update all data for it according to the fetched information. The publication reference instance is not duplicated.
-- If the publication has been blacklisted previously, nothing will be fetched. This behavior can be overridden by manually checking the box below the DOI/PMID field.
-- The labels of the publication will include all labels set for the curator.
